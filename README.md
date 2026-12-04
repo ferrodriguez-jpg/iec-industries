@@ -6,6 +6,6 @@ Website for Industrial Energetica Corporation (iecindustries.net), moved from Wi
 - `contact.html` – contact page (keeps the old `/contact` link)
 - `styles.css` – styles
 - `script.js` – mobile menu and contact form
-- `assets/` – logos (`logo.png`, `fish-camaron.png`, `iec.png`)
+- `assets/` – logos (`logo.png`, `central-marble.png`, `gwm.png`) and map (`north-america.svg`)
 
 Powered by Carrot IBC.
