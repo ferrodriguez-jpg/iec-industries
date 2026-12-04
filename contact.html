@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IEC Industries | Contact</title>
+  <meta name="description" content="Industrial Energetica Corporation is an industrial holding company connecting customers with producers and fabricators across the US and Mexico.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="brand" aria-label="IEC Industries home">
+        <img src="assets/logo.png" alt="IEC Industries Industrial Energetica Corporation Logo" onerror="this.remove()">
+        <span class="brand-text">IEC <span>Industries</span></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#what-we-do">What we do</a></li>
+        <li><a href="index.html#why-us">Why us</a></li>
+        <li><a href="index.html#industries">Industries &amp; Portfolio</a></li>
+        <li><a href="contact.html" class="btn">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Contact us</h1>
+        <p>Tell us about your project, sourcing needs, or partnership interest.</p>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Contact</span>
+          <h2>Get in touch</h2>
+          <p style="color:var(--muted);font-size:1.1rem">Tell us about your project, sourcing needs, or partnership interest.</p>
+          <a class="contact-line" href="mailto:info@iecindustries.net">info@iecindustries.net</a>
+          <a class="contact-line" href="tel:+17138762771">+1 (713) 876-2771</a>
+        </div>
+        <form class="contact-form" novalidate>
+          <div class="row">
+            <label>First name <input name="first" type="text" autocomplete="given-name"></label>
+            <label>Last name <input name="last" type="text" autocomplete="family-name"></label>
+          </div>
+          <label>Email * <input name="email" type="email" required autocomplete="email"></label>
+          <label>How can we help? <textarea name="message"></textarea></label>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-text" style="color:#fff">IEC <span style="color:var(--accent-light)">Industries</span></div>
+          <p>Industrial Energetica Corporation</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+17138762771">+1 (713) 876-2771</a></li>
+            <li><a href="mailto:info@iecindustries.net">info@iecindustries.net</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="index.html#what-we-do">What we do</a></li>
+            <li><a href="index.html#why-us">Why us</a></li>
+            <li><a href="index.html#industries">Industries &amp; Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Industrial Energetica Corporation</span>
+        <span>Powered by <a href="https://www.carrotibc.com" target="_blank" rel="noopener">Carrot IBC</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
