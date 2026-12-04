@@ -174,3 +174,42 @@ form .btn { width: 100%; padding: 13px; }
   .cards, .row { grid-template-columns: 1fr; }
   .brand span { display: none; }
 }
+
+/* ---- Round 2 tweaks ---- */
+.site-header.scrolled .nav { box-shadow: 0 6px 24px rgba(1,2,44,.08); }
+.nav { transition: box-shadow .3s; }
+
+.hero-actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.link-arrow { text-decoration: none; font-family: var(--display); font-weight: 700; color: var(--button); }
+.link-arrow:hover { color: var(--blue); }
+.hero-logo { filter: drop-shadow(0 18px 30px rgba(37,76,185,.15)); }
+
+.card { display: flex; flex-direction: column; gap: 18px; border: 1px solid transparent; }
+.card:hover { border-color: #d5d9ea; background: #fff; }
+.card-num { font-family: var(--display); font-weight: 800; font-size: 15px; color: var(--periwinkle); letter-spacing: .08em; }
+
+.pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.pills li { background: var(--lavender); color: var(--text); border-radius: 999px; padding: 9px 20px; font-size: 16px; transition: background .2s, color .2s; }
+.pills li:hover { background: var(--button); color: #fff; }
+
+.logos { gap: 28px; }
+.logos figure {
+  background: #fff; border-radius: 20px; width: 240px; height: auto; padding: 28px 24px 22px;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  transition: transform .25s, box-shadow .25s;
+}
+.logos figure:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(1,2,44,.08); }
+.logos img { height: 150px; width: 150px; max-height: none; object-fit: contain; }
+.logos figcaption { font-family: var(--display); font-weight: 700; font-size: 15px; color: var(--navy); text-align: center; }
+
+:root { --footer: #d3d6e3; }
+.footer-grid { border-bottom-color: #a9adbf; }
+
+.form-note { margin: -12px 0 0; font-size: 15px; color: var(--button); min-height: 1em; }
+
+@media (max-width: 560px) {
+  .logos figure { width: 100%; max-width: 280px; }
+}
+.logos { align-items: stretch; }
+.logos figcaption { min-height: 2.6em; display: flex; align-items: center; }
+.logos img { height: 170px; width: 170px; }
